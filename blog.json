@@ -1,0 +1,194 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "admin@example.com",
+      "password": "$2a$10$rOvHdK7V8hNlJf9A1B2C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0",
+      "avatar": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=anime%20boy%20avatar%20cool%20blue%20hair%20glasses%20portrait%20handsome&image_size=square",
+      "cover": "",
+      "bio": "管理员账号",
+      "slogan": "欢迎来到博客",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "username": "晚景妤",
+      "email": "1216939234@qq.com",
+      "password": "$2a$10$rOvHdK7V8hNlJf9A1B2C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0",
+      "avatar": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=cute%20anime%20girl%20avatar%20pink%20hair%20soft%20pastel%20portrait&image_size=square",
+      "cover": "",
+      "bio": "博客主人",
+      "slogan": "所思藏笔墨，温柔渡朝夕",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Next.js 15 入门指南",
+      "content": "# Next.js 15 入门指南\n\n欢迎来到 Next.js 15 的世界！这是一个功能强大的全栈框架。\n\n## 什么是 Next.js？\n\nNext.js 是一个基于 React 的全栈框架，提供了服务端渲染、静态生成等多种渲染方式。\n\n### 主要特性\n\n- 服务端渲染 (SSR)\n- 静态站点生成 (SSG)\n- 增量静态再生 (ISR)\n- App Router\n\n## 快速开始\n\n```bash\nnpx create-next-app@15.5.0 . --ts --tailwind\n```\n\n## 总结\n\nNext.js 15 带来了很多新特性，值得深入学习！",
+      "excerpt": "欢迎来到 Next.js 15 的世界！这是一篇详细的入门指南，涵盖了服务端渲染、静态生成等核心概念。",
+      "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20tech%20blog%20header%20with%20blue%20gradient&image_size=landscape_16_9",
+      "tags": "Next.js,React,前端",
+      "readCount": 128,
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-15T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "title": "Tailwind CSS 实战技巧",
+      "content": "# Tailwind CSS 实战技巧\n\nTailwind CSS 是一个实用优先的 CSS 框架。\n\n## 为什么选择 Tailwind？\n\n- 快速开发\n- 高度定制\n- 响应式设计\n\n## 高级技巧\n\n### 自定义主题\n\n在 `tailwind.config.ts` 中扩展主题配置。\n\n### 组件化\n\n将常用样式封装为组件。",
+      "excerpt": "掌握 Tailwind CSS 的高级技巧，提升你的开发效率！",
+      "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=colorful%20css%20code%20editor%20with%20purple%20theme&image_size=landscape_16_9",
+      "tags": "Tailwind,CSS,样式",
+      "readCount": 89,
+      "createdAt": "2024-01-10T14:30:00.000Z",
+      "updatedAt": "2024-01-10T14:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "title": "TypeScript 类型体操入门",
+      "content": "# TypeScript 类型体操入门\n\nTypeScript 的类型系统非常强大，让我们一起来探索！\n\n## 基础类型\n\n```typescript\ntype StringOrNumber = string | number\ntype Nullable<T> = T | null\n```\n\n## 进阶技巧\n\n条件类型、映射类型、模板字面量类型。",
+      "excerpt": "深入理解 TypeScript 类型系统，写出更安全的代码！",
+      "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=typescript%20logo%20with%20green%20code%20background&image_size=landscape_16_9",
+      "tags": "TypeScript,类型,进阶",
+      "readCount": 156,
+      "createdAt": "2024-01-05T09:15:00.000Z",
+      "updatedAt": "2024-01-05T09:15:00.000Z"
+    }
+  ],
+  "comments": [],
+  "likes": [],
+  "animes": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "间谍过家家",
+      "cover": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=400&h=600&fit=crop",
+      "totalEpisodes": 25,
+      "watchedEpisodes": 12,
+      "status": "watching",
+      "rating": 9.0,
+      "season": "2022年4月",
+      "description": "为了执行任务而组建临时家庭的间谍，收养了拥有读心术的女儿，展开一场笑中带泪的家庭喜剧。",
+      "createdAt": "2024-10-01T00:00:00.000Z",
+      "updatedAt": "2024-10-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "title": "咒术回战",
+      "cover": "https://images.unsplash.com/photo-1612178537253-bccd437b730e?w=400&h=600&fit=crop",
+      "totalEpisodes": 24,
+      "watchedEpisodes": 20,
+      "status": "watching",
+      "rating": 8.8,
+      "season": "2020年10月",
+      "description": "虎杖悠仁吞下诅咒之王的手指，为了拯救被诅咒缠身的人们，踏上了咒术师的道路。",
+      "createdAt": "2024-10-01T00:00:00.000Z",
+      "updatedAt": "2024-10-01T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "title": "进击的巨人",
+      "cover": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=400&h=600&fit=crop",
+      "totalEpisodes": 87,
+      "watchedEpisodes": 87,
+      "status": "completed",
+      "rating": 9.5,
+      "season": "2013年4月",
+      "description": "人类在巨人的威胁下苟延残喘，艾伦亲眼看着母亲被巨人吞噬，立誓要消灭所有巨人。",
+      "createdAt": "2024-10-01T00:00:00.000Z",
+      "updatedAt": "2024-10-01T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "title": "葬送的芙莉莲",
+      "cover": "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=400&h=600&fit=crop",
+      "totalEpisodes": 28,
+      "watchedEpisodes": 14,
+      "status": "watching",
+      "rating": 9.2,
+      "season": "2023年10月",
+      "description": "勇者辛美尔去世后，精灵魔法使芙莉莲开始回顾过去80年的冒险，重新理解人类的情感。",
+      "createdAt": "2024-10-01T00:00:00.000Z",
+      "updatedAt": "2024-10-01T00:00:00.000Z"
+    }
+  ],
+  "musics": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "阿修羅ちゃん",
+      "artist": "Ado",
+      "cover": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&h=400&fit=crop",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+      "duration": 237,
+      "liked": true,
+      "createdAt": "2024-10-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "title": "night dancer",
+      "artist": "imase",
+      "cover": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400&h=400&fit=crop",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+      "duration": 195,
+      "liked": true,
+      "createdAt": "2024-10-02T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "title": "夜曲",
+      "artist": "周杰伦",
+      "cover": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400&h=400&fit=crop",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+      "duration": 269,
+      "liked": false,
+      "createdAt": "2024-10-03T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "title": "红莲华",
+      "artist": "LiSA",
+      "cover": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&h=400&fit=crop",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+      "duration": 198,
+      "liked": true,
+      "createdAt": "2024-10-04T00:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "title": "残骸",
+      "artist": "imase",
+      "cover": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400&h=400&fit=crop",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",
+      "duration": 215,
+      "liked": false,
+      "createdAt": "2024-10-05T00:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "userId": 1,
+      "title": "おちゃめ",
+      "artist": "さとく",
+      "cover": "https://images.unsplash.com/photo-1504898770365-14faca6a7320?w=400&h=400&fit=crop",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3",
+      "duration": 180,
+      "liked": true,
+      "createdAt": "2024-10-06T00:00:00.000Z"
+    }
+  ]
+}
